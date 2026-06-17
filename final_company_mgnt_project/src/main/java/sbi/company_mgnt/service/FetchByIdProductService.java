@@ -1,0 +1,7 @@
+package sbi.company_mgnt.service;
+
+import sbi.company_mgnt.entity.Product;
+
+public interface FetchByIdProductService {
+    Product fetchProductById(int id);
+}
